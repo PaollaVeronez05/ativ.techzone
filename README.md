@@ -1,8 +1,8 @@
-Aqui está o **README completo, estruturado e no mesmo padrão profissional dos anteriores**, pronto para colocar no seu GitHub 👇
 
----
 
 # 🏢 Sistema de Portaria Inteligente – TechZone
+
+---
 
 ## 📌 Sobre o Projeto
 
@@ -210,4 +210,3 @@ Este projeto reforça conceitos fundamentais da programação:
 
 ---
 
-Só me falar que eu preparo a versão premium para destacar ainda mais seu GitHub 🚀
