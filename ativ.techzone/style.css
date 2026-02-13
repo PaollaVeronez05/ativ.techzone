@@ -1,0 +1,59 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: hsl(211, 100%, 88%);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+.header {
+    background-color: #165395;
+    color: white;
+    padding: 20px;
+}
+
+
+.container {
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 90px;
+    }
+
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+button:hover {
+    background-color: #1e40af;
+}
+
+
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+
